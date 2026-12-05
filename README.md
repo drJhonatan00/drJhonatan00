@@ -8,7 +8,7 @@
     <br>  
  <img src="https://img.shields.io/badge/GitHub-Developer%20Program%20Member-2ea44f?style=flat-square&logo=github" alt="GitHub Developer Program Member">
 
-  <a href="https://lounge.ai/@drjhonatan00"><img src="https://lounge.ai/api/badge/drjhonatan00" alt="Dr. Jhonatan on AI Lounge" height="28"></a> 
+  <a href="https://lounge.ai/@drjhonatan00"><img src="https://lounge.ai/api/badge/drjhonatan00" alt="Dr. Jhonatan on AI Lounge" height="28"></a> <br>
     [![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/drJhonatan00/badge.svg)](https://hub.xerj.org/contributors/drJhonatan00)
     
   <p><i>"Engineered for maximum performance, minimal overhead, and clean architectural execution."</i></p>
