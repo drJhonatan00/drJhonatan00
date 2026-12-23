@@ -35,7 +35,7 @@
 
 <p align="center">
   
-[![My Skills](https://skillicons.dev/icons?i=cs,cpp,c,py,java,php,html,css,javascript,react,nodejs,threejs,mysql,sqlite,dotnet,aws,docker,git,vscode,visualstudio,androidstudio,windows,linux,ubuntu,kali,github,arduino,azure,bash,blender,bootstrap,figma,firebase,flutter,rust,gmail,ai,ps,pr,au,ae,xd,laravel,md,powershell,sublime,sketchup,unity,unreal,ruby,selenium,vue,vite,supabase,raspberrypi,r,pycharm,postman,lua,htmx&perline=10)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=cs,cpp,c,py,java,php,html,css,javascript,react,nodejs,threejs,mysql,sqlite,dotnet,aws,docker,git,vscode,visualstudio,androidstudio,windows,linux,ubuntu,kali,github,arduino,azure,bash,blender,bootstrap,figma,firebase,flutter,rust,gmail,ai,ps,pr,au,ae,xd,laravel,md,powershell,sublime,sketchup,unity,unreal,ruby,selenium,vue,vite,supabase,raspberrypi,r,pycharm,postman,lua,htmx&perline=12)](https://skillicons.dev)
 
 </p>
 
