@@ -17,7 +17,7 @@
 ### Tech Stack & Core Competencies
 
 **Languages**
-`C` • `C++` • `C# (.NET)` • `Rust` • `Python` • `Java` • `PHP` • `JavaScript` • `Ruby` • `HTML5 / CSS3`
+`C` • `C++` • `C# (.NET)` • `Rust` • `Python` • `Java` • `PHP` • `JavaScript` • `Ruby` • `Lua` • `HTML5 / CSS3`
 
 **Systems & Architecture**
 `Vulkan API` • `ARM64 Optimization` • `Low-Level Debugging` • `Reverse Engineering` • `PWM & Hardware Management`
