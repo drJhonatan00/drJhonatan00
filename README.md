@@ -23,7 +23,7 @@
 `Vulkan API` • `ARM64 Optimization` • `Low-Level Debugging` • `Reverse Engineering` • `PWM & Hardware Management`
 
 **Frameworks & Tools**
-`Neural Models` • `Android NDK` • `Git` • `MySQL / Database Architecture` • `SQL Server` • `Node.js` • `Tree.js` • `React`
+`Neural Models` • `Android NDK` • `Git` • `MySQL / Database Architecture` • `SQL Server` • `Node.js` • `Tree.js` • `Vue.js` • `React`
 
 **Design & Front-End**
 `Corel Draw` • `Adobe Photoshop` • `Adobe Ilustrator` • `Adobe XD` • `Adobe Premiere` • `Adobe Dreamweaver` • `CapCut` • `Figma`
